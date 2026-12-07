@@ -106,7 +106,7 @@
 
 - 声卡 [14.x下无法加载，14.x以上系统没此问题，声卡 ID 使用说明](Changelog.md#oc--clover-%E5%85%B3%E4%BA%8E%E5%A3%B0%E5%8D%A1id-%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B5)
   - 驱动 MIC 方法1 (`2026-10`) ([https://github.com/pokipoi/LatSOF-Audio](https://github.com/pokipoi/LatSOF-Audio)、[https://github.com/pokipoi/Xiaoxin13-Hackintosh-EFI](https://github.com/pokipoi/Xiaoxin13-Hackintosh-EFI))
-  - 驱动 MIC 方法2 (`2026-11`) ([IntelSSTDMIC/docs/XIAOXIN-PRO13.md](https://github.com/qqaoshi888/IntelSSTDMIC/blob/main/docs/XIAOXIN-PRO13.md)  https://bbs.pcbeta.com/viewthread-2084408-1-1.html
+  - 驱动 MIC 方法2 (`2026-11`) ([IntelSSTDMIC/docs/XIAOXIN-PRO13.md](https://github.com/qqaoshi888/IntelSSTDMIC/blob/main/docs/XIAOXIN-PRO13.md)、https://bbs.pcbeta.com/viewthread-2084408-1-1.html
 
 - 其它 `ACPI` 补丁修复采用 `hotpatch` 方式，文件位于 `/ACPI/patched`
 
